@@ -1,0 +1,20 @@
+---
+
+### 2. `.gitignore`
+
+```gitignore
+# Fichiers de configuration OS
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires Tableau
+*.twb.lck
+*.twd
+*.tmp
+
+# Environnements / Cache
+.vscode/
+.idea/
+
+# Fichiers de données volumineux ou temporaires (si nécessaire)
+# data/*.zip
